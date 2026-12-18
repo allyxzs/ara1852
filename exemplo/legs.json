@@ -1,0 +1,43 @@
+{
+  "tank_liters": 17,
+  "consumption_km_l": 21,
+  "fuel_price": 5.89,
+  "start_fuel_percent": 80,
+  "legs": [
+    {
+      "label": "City exit",
+      "km": 64,
+      "avg_kmh": 72,
+      "rain_mm": 0,
+      "wind_kmh": 18
+    },
+    {
+      "label": "Mountain pass",
+      "km": 118,
+      "avg_kmh": 54,
+      "rain_mm": 4,
+      "wind_kmh": 32
+    },
+    {
+      "label": "Coastal highway",
+      "km": 156,
+      "avg_kmh": 88,
+      "rain_mm": 1,
+      "wind_kmh": 41
+    },
+    {
+      "label": "Inland return",
+      "km": 142,
+      "avg_kmh": 79,
+      "rain_mm": 0,
+      "wind_kmh": 22
+    },
+    {
+      "label": "Home stretch",
+      "km": 58,
+      "avg_kmh": 66,
+      "rain_mm": 2,
+      "wind_kmh": 15
+    }
+  ]
+}
